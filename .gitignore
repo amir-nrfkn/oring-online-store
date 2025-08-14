@@ -1,0 +1,31 @@
+# Node
+node_modules/
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build output / caches
+dist/
+.vite/
+.vitest/
+coverage/
+*.tsbuildinfo
+
+# Env files (commit an .env.example instead)
+.env
+.env.*.local
+!.env.example
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Misc
+*.swp
+*~
